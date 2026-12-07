@@ -1,0 +1,697 @@
+/* ==========================================
+   SK ROADLINES - PROFESSIONAL HOME PAGE
+========================================== */
+
+.website {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+}
+
+.website * {
+  box-sizing: border-box;
+}
+
+/* NAVIGATION */
+
+.website-nav {
+  background: #0b1f3a;
+  color: white;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 15px #00000018;
+}
+
+.website-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 45px;
+  height: 45px;
+  background: #2563eb;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 900;
+  color: white;
+}
+
+.website-brand h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.website-brand span {
+  color: #93c5fd;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.website-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.website-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.website-links a:hover {
+  color: #60a5fa;
+}
+
+.website-nav-actions {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.website-nav-actions button {
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.nav-login {
+  background: white;
+  color: #0b1f3a;
+}
+
+.nav-dashboard {
+  background: #2563eb;
+  color: white;
+}
+
+.website-nav-actions button:hover {
+  transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+
+.website-hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 70px 8%;
+  color: white;
+  background:
+    linear-gradient(110deg, #071a35 15%, #102e52 65%, #1e40af 100%);
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid #60a5fa66;
+  border-radius: 30px;
+  background: #2563eb30;
+  color: #93c5fd;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.hero-content h1 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.12;
+  margin: 23px 0;
+  font-weight: 900;
+}
+
+.hero-content h1 span {
+  color: #60a5fa;
+}
+
+.hero-content p {
+  max-width: 600px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #dbeafe;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.hero-actions button {
+  padding: 15px 23px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.hero-actions button:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+}
+
+.hero-actions .hero-secondary {
+  background: transparent;
+  border: 1px solid #93c5fd;
+  color: white;
+}
+
+.hero-actions .hero-secondary:hover {
+  background: #ffffff18;
+}
+
+.hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 35px;
+  color: #bfdbfe;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+  width: 360px;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-truck-card {
+  width: 100%;
+  padding: 35px 25px;
+  border: 1px solid #ffffff30;
+  border-radius: 22px;
+  background: #ffffff12;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  box-shadow: 0 20px 50px #00000025;
+}
+
+.truck-symbol {
+  font-size: 100px;
+  margin-bottom: 15px;
+}
+
+.hero-truck-card h3 {
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.hero-truck-card p {
+  color: #bfdbfe;
+}
+
+.hero-stat-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.hero-stat-row div {
+  padding: 15px 8px;
+  border-radius: 10px;
+  background: #ffffff15;
+}
+
+.hero-stat-row strong {
+  display: block;
+  font-size: 23px;
+  color: #93c5fd;
+}
+
+.hero-stat-row small {
+  color: #dbeafe;
+  font-size: 11px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading > span,
+.website-contact > span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  color: #0b1f3a;
+  font-size: 34px;
+  font-weight: 900;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* ABOUT */
+
+.website-about {
+  padding: 75px 8%;
+  text-align: center;
+  background: white;
+}
+
+.website-about > p {
+  max-width: 850px;
+  margin: 20px auto 0;
+  line-height: 1.9;
+  color: #526078;
+  font-size: 16px;
+}
+
+/* SERVICES */
+
+.website-services {
+  padding: 75px 8%;
+  background: #f1f5f9;
+}
+
+.website-service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.website-service-card {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 20px #0f23410a;
+  transition: 0.25s ease;
+}
+
+.website-service-card:hover {
+  transform: translateY(-6px);
+  border-color: #93c5fd;
+  box-shadow: 0 12px 30px #0f234118;
+}
+
+.service-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  border-radius: 14px;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.website-service-card h3 {
+  color: #12315b;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.website-service-card p {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* ENQUIRY SECTION */
+
+.website-enquiry {
+  padding: 75px 8%;
+  background: white;
+}
+
+.enquiry-form {
+  max-width: 850px;
+  margin: 30px auto 0;
+  padding: 35px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px #0f23410a;
+}
+
+.enquiry-form h3 {
+  color: #102a50;
+  font-size: 19px;
+  margin: 25px 0 15px;
+}
+
+.enquiry-form h3:first-child {
+  margin-top: 0;
+}
+
+.enquiry-form label {
+  display: block;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 16px 0 8px;
+}
+
+.enquiry-form input {
+  width: 100%;
+  padding: 14px;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 14px;
+  color: #172033;
+  margin-bottom: 12px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.enquiry-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb18;
+}
+
+.location-section {
+  margin: 25px 0;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.location-section h3 {
+  margin-top: 0;
+  color: #1d4ed8;
+}
+
+.enquiry-submit {
+  width: 100%;
+  padding: 16px;
+  margin-top: 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.enquiry-submit:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.enquiry-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.enquiry-message {
+  padding: 14px;
+  border-radius: 8px;
+  background: white;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* LOCATION DETAILS */
+
+.location-details {
+  background: #ecfdf5;
+  padding: 15px;
+  margin: 15px 0;
+  border: 1px solid #bbf7d0;
+  border-radius: 9px;
+  color: #166534;
+  overflow-wrap: anywhere;
+}
+
+.location-details p {
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.location-details button {
+  margin-top: 8px;
+  padding: 11px 16px;
+  background: #15803d;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.location-details button:hover {
+  background: #166534;
+}
+
+/* LOCATION MAP */
+
+.location-map-container {
+  width: 100%;
+  margin: 15px 0;
+}
+
+.location-map-container > p {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.selected-location {
+  margin-top: 12px;
+  padding: 12px;
+  background: #eff6ff;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  color: #222;
+}
+
+.location-error {
+  color: red;
+  font-size: 14px;
+}
+
+.leaflet-container {
+  z-index: 1;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+
+.website-contact {
+  padding: 75px 8%;
+  text-align: center;
+  background: linear-gradient(120deg, #eaf2ff, #dbeafe);
+}
+
+.website-contact h2 {
+  color: #0b1f3a;
+  font-size: 34px;
+  font-weight: 900;
+  margin: 15px 0;
+}
+
+.website-contact p {
+  max-width: 650px;
+  margin: 15px auto;
+  color: #526078;
+  line-height: 1.8;
+}
+
+.website-contact button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+.website-contact button:hover {
+  background: #1d4ed8;
+}
+
+/* FOOTER */
+
+.website-footer {
+  background: #071a35;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.website-footer h3 {
+  font-size: 24px;
+  margin: 0 0 12px;
+}
+
+.website-footer p {
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .website-service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .website-hero {
+    padding: 60px 6%;
+  }
+
+  .hero-visual {
+    width: 300px;
+    min-width: 250px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+  .website-nav {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .website-brand {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .website-links {
+    justify-content: center;
+    gap: 13px;
+  }
+
+  .website-nav-actions {
+    justify-content: center;
+  }
+
+  .website-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6%;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-features {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .website-about,
+  .website-services,
+  .website-enquiry,
+  .website-contact {
+    padding: 55px 6%;
+  }
+
+  .section-heading h2,
+  .website-contact h2 {
+    font-size: 28px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 500px) {
+  .website-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .website-brand h2 {
+    font-size: 19px;
+  }
+
+  .website-links {
+    gap: 10px;
+  }
+
+  .website-links a {
+    font-size: 12px;
+  }
+
+  .website-nav-actions button {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions button {
+    width: 100%;
+  }
+
+  .enquiry-form {
+    padding: 20px;
+  }
+
+  .location-section {
+    padding: 13px;
+  }
+}

@@ -1,0 +1,125 @@
+/* ===== AUTHENTICATION PAGE ===== */
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 16px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #0b1f3a, #163e70, #2563a6);
+}
+
+/* ===== LOGIN / SIGNUP CARD ===== */
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ===== HEADINGS ===== */
+
+.auth-card h1 {
+  color: #102d50;
+  font-size: 27px;
+  font-weight: 800;
+  margin: 0 0 10px;
+  letter-spacing: 0.5px;
+}
+
+.auth-card h2 {
+  color: #2563a6;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 12px 0 25px;
+}
+
+/* ===== INPUT FIELDS ===== */
+
+.auth-card input {
+  width: 100%;
+  padding: 14px 15px;
+  margin: 10px 0;
+  border: 1px solid #d4deea;
+  border-radius: 9px;
+  box-sizing: border-box;
+  font-size: 15px;
+  color: #1e293b;
+  background: #f8fafc;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.auth-card input:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.auth-card input::placeholder {
+  color: #94a3b8;
+}
+
+/* ===== BUTTON ===== */
+
+.auth-card button {
+  width: 100%;
+  padding: 14px 20px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #174b83, #2563eb);
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.auth-card button:hover {
+  background: linear-gradient(135deg, #123b68, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(37, 99, 235, 0.25);
+}
+
+/* ===== TEXT AND LINKS ===== */
+
+.auth-card p {
+  color: #475569;
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.auth-card a {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.auth-card a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 23px;
+  }
+
+  .auth-card h2 {
+    font-size: 19px;
+  }
+}
