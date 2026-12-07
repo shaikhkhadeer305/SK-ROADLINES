@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn[standard]
+pandas==3.1.2
+numpy==2.2.2
+joblib==1.6.0
+scikit-learn==1.9.1
+pydantic
+python-multipart
+reportlab==5.1.3

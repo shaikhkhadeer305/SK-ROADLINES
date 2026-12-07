@@ -17,3 +17,7 @@ dist/
 # Temporary files
 .DS_Store
 *.log
+
+backend/uploads
+backend/*.db
+backend/_pycache_/
